@@ -1,0 +1,48 @@
+EV-1004-01 v2 DLP configuration export (after CHG-0001)
+Exported: 2026-12-01T16:37:02.5613350+01:00 by Asare@Gavor.onmicrosoft.com
+
+=== POLICIES ===
+
+Name               : DLP – Vendor Bank Details – External Sharing
+Mode               : Enable
+ExchangeLocation   : {All}
+SharePointLocation : {All}
+OneDriveLocation   : {All}
+TeamsLocation      : {All}
+WhenCreated        : 30.11.2026 21:21:12
+WhenChanged        : 01.12.2026 16:33:56
+
+Name               : DLP – Drawing Numbers – External Sharing
+Mode               : Enable
+ExchangeLocation   : {All}
+SharePointLocation : {All}
+OneDriveLocation   : {All}
+TeamsLocation      : {All}
+WhenCreated        : 30.11.2026 21:34:34
+WhenChanged        : 01.12.2026 06:05:01
+
+
+=== RULES ===
+
+Name                   : Vendor bank details shared externally
+ParentPolicyName       : DLP – Vendor Bank Details – External Sharing
+BlockAccess            : True
+BlockAccessScope       : PerUser
+NotifyAllowOverride    : 
+ReportSeverityLevel    : High
+GenerateAlert          : {true}
+GenerateIncidentReport : {asare@gavor.onmicrosoft.com}
+IncidentReportContent  : Default
+WhenChanged            : 01.12.2026 16:34:09
+
+Name                   : Drawing numbers shared externally
+ParentPolicyName       : DLP – Drawing Numbers – External Sharing
+BlockAccess            : True
+BlockAccessScope       : PerUser
+NotifyAllowOverride    : WithJustification
+ReportSeverityLevel    : Medium
+GenerateAlert          : {true}
+GenerateIncidentReport : {}
+IncidentReportContent  : 
+WhenChanged            : 30.11.2026 21:34:44
+

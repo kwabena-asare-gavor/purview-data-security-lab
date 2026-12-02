@@ -1,0 +1,24 @@
+Weser Maschinenbau GmbH - Test file for Microsoft Purview sensitive info types
+All data in this file is fictional and for lab testing only.
+
+=== SHOULD MATCH ===
+
+1) Drawing number (engineering IP)
+Bitte die Zeichnung ZN-482913 an die Fertigung senden.
+CAD drawing number ZN-100245 belongs to project Turbine A.
+
+2) Customer number (Business Central export)
+Kundennummer: KD-10045, Firma Nordsee Logistik, Bremerhaven.
+Debitor KD-20871 hat die Rechnung bezahlt.
+
+3) Vendor bank details (vendor registration)
+Lieferantenstammdaten - neuer Kreditor
+Firma: Beispiel Stahl GmbH, HRB 12345 HB
+Bankverbindung IBAN: DE89 3704 0044 0532 0130 00
+
+=== SHOULD NOT MATCH ===
+
+4) Wrong formats (no keywords nearby, broken numbers)
+Order reference XKD-100456 was shipped.
+Part code ZN-12345 (only 5 digits).
+Fake IBAN DE00 0000 0000 0000 0000 00 in a random sentence.
