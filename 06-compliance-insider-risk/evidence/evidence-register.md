@@ -12,5 +12,7 @@
 | ID | Change | Reason | Requested / implemented | Date | Verified |
 |---|---|---|---|---|---|
 | CHG-0001 | Added incident report email (`GenerateIncidentReport` = asare@gavor.onmicrosoft.com, content Default) to rule "Vendor bank details shared externally" | Align configuration with the DLP incident runbook (email for High severity) | K. Asare Gavor | 01.12.2026 16:34 | `Get-DlpComplianceRule`: WhenChanged 01.12.2026 16:34:09 |
+| CHG-0003 | Proposed: turn on processing of encrypted sensitivity-labelled files in SharePoint/OneDrive (Office for the web) | Word on the web cannot open encrypted files ("protected by IRM"); found 05.12.2026 | Open – decision pending | – | – |
+| CHG-0004 | Removed `AuthenticatedUsers` from the encryption rights of label "Sensitive HR information"; only hrteam@… (Co-Author) remains | Label granted access to any Microsoft account, so the HR-only restriction had no effect (found by PowerShell export, not visible in the portal summary) | K. Asare Gavor | 05.12.2026 14:33 | `Get-Label` LabelActions → rightsdefinitions = hrteam only |
 
 **Rules:** one ID per piece of evidence; system-generated evidence first; record date, owner and hash; redact personal data the auditor does not need.

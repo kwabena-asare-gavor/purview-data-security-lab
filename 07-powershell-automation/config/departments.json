@@ -1,0 +1,37 @@
+{
+  "_comment": "Sample configuration. Replace the domain and users with your own tenant. One entry per department. Run the scripts in a test tenant first.",
+  "TenantDomain": "contoso.onmicrosoft.com",
+  "LabelPolicyName": "Department Labels Policy",
+  "LabelPolicyScope": "All",
+  "CoAuthorRights": "VIEW,VIEWRIGHTSDATA,DOCEDIT,EDIT,PRINT,EXTRACT,REPLY,REPLYALL,FORWARD,OBJMODEL",
+  "Departments": [
+    {
+      "Department": "HR",
+      "GroupDisplayName": "HR Team",
+      "GroupAlias": "hrteam",
+      "GroupDescription": "HR department - access to HR confidential documents",
+      "Owner": "anna.weber",
+      "Members": ["anna.weber", "clara.schulz"],
+      "ParentLabelName": "HR Data List",
+      "ParentLabelDisplayName": "HR confidential Information",
+      "LabelName": "HR labels information",
+      "LabelDisplayName": "Sensitive HR information",
+      "LabelTooltip": "This information is limited to the HR department",
+      "FooterText": "HR-Confidential-HR team only"
+    },
+    {
+      "Department": "Finance",
+      "GroupDisplayName": "Finance Team",
+      "GroupAlias": "financeteam",
+      "GroupDescription": "Finance department - access to finance confidential documents",
+      "Owner": "david.klein",
+      "Members": ["david.klein"],
+      "ParentLabelName": "Finance Data List",
+      "ParentLabelDisplayName": "Finance confidential Information",
+      "LabelName": "Finance labels information",
+      "LabelDisplayName": "Sensitive Finance information",
+      "LabelTooltip": "This information is limited to the Finance department",
+      "FooterText": "Finance-Confidential-Finance team only"
+    }
+  ]
+}

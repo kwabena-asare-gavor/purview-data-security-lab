@@ -13,6 +13,7 @@ This guide lets you rebuild the whole lab yourself. Each part has the steps, the
 | [5](05-retention-ediscovery.md) | Retention (AO/HGB), eDiscovery, audit search | 2.5 h |
 | [6](06-compliance-manager.md) | Compliance Manager, evidence, gap analysis | 3 h |
 | [7](07-insider-risk.md) | Insider risk management (German context) | 1 h |
+| [8](../07-powershell-automation/README.md) | PowerShell: department labels, evidence export, offboarding | 2 h |
 
 ## Before you start
 - A **Microsoft 365 E5 trial** (Admin center → Marketplace). It is free for one month. **Set a reminder to turn off recurring billing** before it ends.
